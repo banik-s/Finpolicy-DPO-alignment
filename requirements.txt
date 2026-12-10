@@ -1,0 +1,10 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.7.0
+gradio>=4.44.0,<6.0.0
+requests>=2.31.0
+python-dotenv>=1.0.1
+torch>=2.2.0
+transformers>=4.45.0
+peft>=0.13.0
+pytest>=8.0.0

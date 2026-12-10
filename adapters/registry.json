@@ -1,0 +1,29 @@
+{
+  "active": "v0_base",
+  "versions": {
+    "v0_base": {
+      "adapter_path": null,
+      "num_train_pairs": 0,
+      "eval_win_rate": null,
+      "eval_json_valid_rate": null,
+      "eval_gl_accuracy": null,
+      "eval_policy_f1": null,
+      "eval_regression_pass_rate": null,
+      "promoted": true,
+      "is_active": true,
+      "created_at": "2026-12-10T20:55:26.437772+00:00"
+    },
+    "v1": {
+      "adapter_path": "C:\\Users\\warden\\AppData\\Local\\Temp\\pytest-of-warden\\pytest-8\\test_eval_gate_and_plot_result0\\adapters\\v1",
+      "num_train_pairs": 0,
+      "eval_win_rate": 0.825,
+      "eval_json_valid_rate": 1.0,
+      "eval_gl_accuracy": 1.0,
+      "eval_policy_f1": 1.0,
+      "eval_regression_pass_rate": 1.0,
+      "promoted": true,
+      "is_active": false,
+      "created_at": "2026-12-10T20:55:26.455532+00:00"
+    }
+  }
+}

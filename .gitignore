@@ -1,0 +1,48 @@
+# Virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# OS & Editor junk
+.DS_Store
+Thumbs.db
+.env
+.env.*
+.vscode/
+.idea/
+
+# Project planning notes
+planning.md
+
+# Runtime SQLite database, WAL/SHM journals & logs
+logs/*.db
+logs/*.db-*
+logs/*.log
+
+# Models, checkpoints & trained LoRA adapter binaries (keep adapters/registry.json tracked)
+models/
+checkpoints/
+adapters/v*/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.gguf
+*.onnx
+*.h5
+
+# Exported / large dataset files & archives
+data/curated_dpo_pairs.jsonl
+*.parquet
+*.arrow
+*.feather
+*.tar.gz
+*.csv.gz
+*.jsonl.gz
+*.zip
